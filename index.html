@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <title>search</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="cruds">
+      <div class="header">
+        <h2>cruds</h2>
+        <p>نظام إدارة منتجات</p>
+      </div>
+      
+      
+      <div class="inputs">
+        <input type="text" id="title" placeholder="عنوان">
+        <div class="price">
+          <input oninput="getTotal()" type="number" id="price" placeholder="السعر">
+          <input oninput="getTotal()" type="number" id="taxes" placeholder="الضرائب">
+          <input oninput="getTotal()" type="number" id="ads" placeholder="الأعلانات">
+          <input oninput="getTotal()" type="number" id="discount" placeholder="الخصم">
+          <small id="total"></small>
+        </div>
+        <input type="number" id="count" placeholder="العدد">
+        <input type="text" id="category" placeholder="الصنف">
+        <button id="submit">إنشاء</button>
+        
+      </div>
+      
+      
+      <div class="outputs">
+        <div class="searchBlock">
+          <input oninput="searchData(this.value)" type="text" id="search" placeholder="بحث">
+          <div class="btnsSearch">
+            <button onclick="getMoodSearch(this.id)" id="searchTitle">بحث بواسطة العنوان</button>
+            <button onclick="getMoodSearch(this.id)" id="searchCategory">بحث بواسطة الصنف</button>
+          </div>
+          
+        </div>
+        <div class="conDelete"></div>
+        <div class="tableCon"><table>
+          <tr>
+            <th>المعرف</th>
+            <th>العنوان</th>
+            <th>السعر</th>
+            <th>الضرائب</th>
+            <th>الأعلانات</th>
+            <th>الخصم</th>
+            <th>المجموع</th>
+            <th>الصنف</th>
+            <th>التعديل</th>
+            <th>الحدف</th>
+          </tr>
+          
+          <tbody id="tbody"></tbody>
+          
+        </table></div>
+        
+      </div>
+    </div>
+    
+    
+    <script src="index.js"></script>
+  </body>
+</html>

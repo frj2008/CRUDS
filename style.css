@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: #005577;
+  font-size: system-ui;
+}
+.cruds {
+  width: 80%;
+  margin: auto;
+  color: #fff;
+}
+.header {
+  text-align: center;
+  margin: 10px 0;
+  text-transform: uppercase;
+}
+h2 {
+  color: #998855;
+  letter-spacing: 2px;
+}
+
+input {
+  width: 100%;
+  height: 30px;
+  margin: 4px 0;
+  outline: none;
+  border: none;
+  background-color: #004865;
+  color: #fff;
+  border-radius: 25px;
+  padding: 8px;
+  transition: 300ms;
+}
+input:focus {
+  background-color: #013A51;
+  transform: scale(1.05);
+}
+input::placeholder {
+  color: #B5BBBDBF;
+}
+.price input {
+  width: 20%;
+  padding: 4px;
+  height: 20px;
+}
+.trueInput {
+  background-color: #00650A;
+  transform: scale(1.05);
+}
+.falseInput {
+  background-color: #650000;
+  transform: scale(1.05);
+}
+#total {
+  background-color: #9D0F05;
+  padding: 4px;
+  border-radius: 20px;
+}
+#total::before {
+  content: "المجموع: ";
+}
+button {
+  width: 100%;
+  background-color: #998855;
+  height: 30px;
+  border-radius: 25px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition-duration: 150ms;
+  margin: 10px 0;
+}
+button:active {
+  background-color: #7D6F47;
+  transform: scale(1.03);
+}
+
+.btnsSearch {
+  display: flex;
+  justify-content: space-between;
+}
+.btnsSearch button {
+  width: 45%;
+}
+#deleteAll {
+  margin: 20px 0;
+}
+.tableCon {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  text-align: center;
+  margin: 10px 0;
+  
+}
+th,td {
+  padding: 5px;
+}
